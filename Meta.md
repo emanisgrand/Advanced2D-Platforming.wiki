@@ -1,0 +1,1 @@
+The Wiki is going to be a great resource for note keeping and a far better alternative to the mess going on in Google docs. 
